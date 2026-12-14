@@ -60,4 +60,4 @@ require (
 	lukechampine.com/blake3 v1.5.3 // indirect
 )
 
-replace github.com/xtls/xray-core => github.com/patterniha/xray-core v0.0.0-20261214080148-be084ade21cd
+replace github.com/xtls/xray-core => github.com/XHTray-DB/Xray-core v0.0.0-20261214170543-9f32e1885c9a
